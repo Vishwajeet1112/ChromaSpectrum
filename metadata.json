@@ -1,0 +1,5 @@
+{
+  "name": "ChromaSpectrum - Color Tint & Shade Generator",
+  "description": "A professional color tool to generate tints and shades from any hex code. Features adjustable spectrum density, color board saving, and dark mode.",
+  "requestFramePermissions": []
+}
